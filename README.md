@@ -15,7 +15,19 @@
 - 📦 **Export** to JSON for custom processing
 - 🚀 **Lightning fast** — scans thousands of files in seconds
 - 🎨 **Beautiful CLI** with colored output
+## 📸 Screenshots
 
+### Dependency Graph
+![Dependency Graph](images/diagram.png)
+
+### Scan Output
+![Scan Output](images/scan-output.png)
+
+### Layer Classification
+![Layers](images/layers.png)
+
+### Violation Detection
+![Violations](images/violation.png)
 ## 🚀 Quick Start
 
 ```bash
