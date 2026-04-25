@@ -1,0 +1,255 @@
+{
+  "nodes": [
+    [
+      "archigen\\cli.py",
+      {
+        "node_type": "file"
+      }
+    ],
+    [
+      "pathlib",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "typer",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "parser",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "rich",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "graph",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "typing",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "archigen\\graph.py",
+      {
+        "node_type": "file"
+      }
+    ],
+    [
+      "json",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "networkx",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "re",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "archigen\\parser.py",
+      {
+        "node_type": "file"
+      }
+    ],
+    [
+      "ast",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "archigen\\__init__.py",
+      {
+        "node_type": "file"
+      }
+    ],
+    [
+      "sample_repo\\example.py",
+      {
+        "node_type": "file"
+      }
+    ],
+    [
+      "os",
+      {
+        "node_type": "module"
+      }
+    ],
+    [
+      "sys",
+      {
+        "node_type": "module"
+      }
+    ]
+  ],
+  "edges": [
+    [
+      "archigen\\cli.py",
+      "pathlib",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\cli.py",
+      "typer",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\cli.py",
+      "parser",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\cli.py",
+      "rich",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\cli.py",
+      "graph",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\cli.py",
+      "typing",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\graph.py",
+      "pathlib",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\graph.py",
+      "json",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\graph.py",
+      "networkx",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\graph.py",
+      "re",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\graph.py",
+      "typing",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\parser.py",
+      "graph",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\parser.py",
+      "pathlib",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\parser.py",
+      "typing",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\parser.py",
+      "ast",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\__init__.py",
+      "graph",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "archigen\\__init__.py",
+      "parser",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "sample_repo\\example.py",
+      "pathlib",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "sample_repo\\example.py",
+      "os",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "sample_repo\\example.py",
+      "json",
+      {
+        "relationship": "imports"
+      }
+    ],
+    [
+      "sample_repo\\example.py",
+      "sys",
+      {
+        "relationship": "imports"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+layers:
+  cli:
+    - "cli\\.py$"
+  core:
+    - "parser\\.py$"
+    - "graph\\.py$"
+    - "rules\\.py$"
+    - "violation_test\\.py$"
+    - "test_core"  # Match any file with 'core' in name
+  utils:
+    - "__init__\\.py$"
+    - "utils\\.py$"
+    - "utils"  # Match the module name 'utils'
+
+rules:
+  - from: "core"
+    to: "utils"
+    level: error
+  - from: "cli"
+    to: "core"
+    level: error
